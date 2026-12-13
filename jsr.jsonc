@@ -7,7 +7,8 @@
 		"./esm": "./lua_fmt_esm.js",
 		"./node": "./lua_fmt_node.js",
 		"./bundler": "./lua_fmt.js",
-		"./web": "./lua_fmt_web.js"
+		"./web": "./lua_fmt_web.js",
+		"./factory": "./lua_fmt_factory.js"
 	},
 	"publish": {
 		"include": [
